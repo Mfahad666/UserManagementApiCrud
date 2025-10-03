@@ -1,0 +1,6 @@
+@UserManagementApiCrud_HostAddress = http://localhost:5058
+
+GET {{UserManagementApiCrud_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
